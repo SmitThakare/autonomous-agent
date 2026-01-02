@@ -26,3 +26,5 @@ storage_buckets/
 # OS
 .DS_Store
 Thumbs.db
+backend/gcs-key.json
+backend/*.json
