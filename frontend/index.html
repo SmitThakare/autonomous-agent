@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Autonomous AI Agent</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h2>🤖 AI Agent</h2>
+                <p class="subtitle">Autonomous • Contextual • Adaptive</p>
+            </div>
+            
+            <div class="sidebar-section">
+                <h3>💾 Storage Stats</h3>
+                <div id="storageStats" class="stats-container">
+                    <p class="loading-text">Loading...</p>
+                </div>
+            </div>
+            
+            <div class="sidebar-section">
+                <h3>🧠 Memory</h3>
+                <div id="memoryInfo" class="memory-info">
+                    <p>Interactions: <span id="interactionCount">0</span></p>
+                    <p>Context: <span id="contextStatus">Active</span></p>
+                </div>
+                <button id="clearMemoryBtn" class="btn btn-secondary btn-block">
+                    Clear Memory
+                </button>
+            </div>
+            
+            <div class="sidebar-footer">
+                <a href="https://github.com/yourusername/autonomous-agent" target="_blank">GitHub</a> •
+                <a href="https://linkedin.com/in/yourprofile" target="_blank">LinkedIn</a>
+            </div>
+        </aside>
+        
+        <!-- Main Chat Area -->
+        <main class="chat-container">
+            <div class="chat-header">
+                <h1>Autonomous Intelligent Agent</h1>
+                <p>I can extract, classify, store, and retrieve information with context awareness</p>
+            </div>
+            
+            <div id="chatMessages" class="chat-messages">
+                <div class="message agent-message">
+                    <div class="message-avatar">🤖</div>
+                    <div class="message-content">
+                        <p>Hello! I'm an autonomous AI agent with memory and tool capabilities.</p>
+                        <p>I can:</p>
+                        <ul>
+                            <li>Extract and classify information from your messages</li>
+                            <li>Store structured data in topic-specific buckets</li>
+                            <li>Remember context across our conversation</li>
+                            <li>Ask clarifying questions when needed</li>
+                            <li>Retrieve past information on request</li>
+                        </ul>
+                        <p>Try telling me about contacts, events, documents, or any information you'd like me to organize!</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="chat-input-container">
+                <textarea 
+                    id="messageInput" 
+                    placeholder="Type your message... (e.g., 'John Doe called about invoice #123 for $500...')"
+                    rows="3"
+                ></textarea>
+                <button id="sendBtn" class="btn btn-primary">
+                    <span id="sendBtnText">Send</span>
+                    <span id="sendBtnLoader" class="loader hidden"></span>
+                </button>
+            </div>
+        </main>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

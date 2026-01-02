@@ -1,0 +1,11 @@
+{
+  "content": {
+    "text": "John Doe called about invoice #123 for $500"
+  },
+  "summary": "From: John Doe called about invoice #123 for $500",
+  "metadata": {
+    "object_id": "53acf587-03d4-4703-95ae-9ddd5247585b",
+    "topic": "billing_inquiries",
+    "stored_at": "2025-12-29T15:19:38.805194"
+  }
+}

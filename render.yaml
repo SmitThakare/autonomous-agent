@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: autonomous-agent
+    env: python
+    buildCommand: pip install -r backend/requirements.txt
+    startCommand: cd backend && gunicorn app:app
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GCS_BUCKET_NAME
+        value: autonomous-agent-storage
+      - key: USE_LOCAL_STORAGE
+        value: false
+      - key: PORT
+        value: 8000
