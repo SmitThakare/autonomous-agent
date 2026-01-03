@@ -1,6 +1,3 @@
-cd ~/Agent-Extraction/autonomous-agent
-
-cat > README.md << 'EOF'
 # 🤖 Autonomous Intelligent Agent
 
 <div align="center">
@@ -608,6 +605,4 @@ Found a bug? Have a question? Want to collaborate?
 Made with ❤️ by Smit Thakare • Columbia University • MS Computer Science '26
 
 </div>
-EOF
 
-echo "✅ Professional README created!"
